@@ -33,3 +33,4 @@ infra/redisdata/
 # Sistema
 .DS_Store
 Thumbs.db
+lingq_clone.db
